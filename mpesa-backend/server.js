@@ -43,7 +43,7 @@ app.post('/api/mpesa/stkpush', getAccessToken, async (req, res) => {
         PartyA: req.body.phone,
         PartyB: process.env.MPESA_SHORTCODE,
         PhoneNumber: req.body.phone,
-        CallBackURL: process.env.CALLBACK_URL,
+        CallBackURL: "https://comforthomes-payment.onrender.com/api/mpesa/callback",
         AccountReference: 'ComfortHomes',
         TransactionDesc: 'STK Push with Receipt'
     };
