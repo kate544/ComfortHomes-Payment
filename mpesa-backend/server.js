@@ -11,8 +11,7 @@ const app = express();
 let payments = {}; 
 
 app.use(cors({
-    origin: 'http://localhost:5174', 
-    methods: ['GET', 'POST']
+  origin: 'https://kate544.github.io'
 }));
 
 app.use(express.json()); 
