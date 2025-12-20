@@ -20,10 +20,10 @@ const MpesaPayment = () => {
         }
 
        try {
-    const response = await axios.post('https://comforthomes-payment.onrender.com/api/mpesa/stkpush', {
-        phone: formattedPhone,
-        amount: parseInt(amount, 10), 
-    });
+const response = await axios.post('https://comforthomes-payment.onrender.com/api/mpesa/stkpush', {
+    phone: formattedPhone,
+    amount: parseInt(amount, 10), 
+});
             if (response.data.ResponseCode === "0") {
                 setMessage('Prompt sent! Enter PIN on your phone.');
             } else {
