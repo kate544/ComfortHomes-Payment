@@ -20,7 +20,7 @@ const MpesaPayment = () => {
         }
 
        try {
-    const response = await axios.post('https://comforthomes-payment.onrender.com/api/mpesa/stkpush', {
+   const response = await axios.post('https://comforthomes-payment.onrender.com/stkpush', {
         phone: formattedPhone,
         amount: parseInt(amount, 10), 
     });
